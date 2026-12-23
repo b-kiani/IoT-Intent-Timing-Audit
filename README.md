@@ -1,0 +1,29 @@
+# IoT intent and evidence timing — numerical audit
+
+[Download the numerical audit](IoT_Numerical_Audit_v9.zip) · Version 9 · 23 December 2026
+
+This archive contains numerical inputs, derived tables, source notices and offline verification scripts. It checks whether an agent proposes a different permitted operation after the target disappears and how scoring time and observation age affect a simulated approval.
+
+## Run the audit
+
+1. Download the ZIP using the link above and GitHub’s **Download raw file** control. The ZIP preserves paths and original line endings.
+2. Extract it into a fresh folder. The top level contains `verify.py`, `SHA256SUMS`, `README.md` and three subdirectories.
+3. From that folder use CPython 3.12 with assertions enabled.
+
+```sh
+python -B verify.py
+```
+
+The script uses the standard library and runs offline. It checks the 36 payload digests and independently recomputes the three panels. The ZIP is 1,543,512 bytes with SHA-256 `e9dd1d3d3f3d4f926154ec1b6a7ddbc48e1e4c6fc5703eddcdb44befc7860c14`.
+
+| Folder | What the scripts check |
+|---|---|
+| audit | Two executions of the same 128 inspection pairs, stage clocks, 13 cutoff conflicts, 60,639 trace assignments and asset omissions |
+| rates | Matched negative proposal rates, score thresholds and stratified paired intervals from 1,198 coded MASSIVE examples |
+| water | Fixed and measured scoring times, shared encoder passes, counterfactual service replay and asset-level sensitivity |
+
+The starting points are frozen scores, recorded durations and specified labels. Reproducing these computations cannot establish label validity, independently measure the original machine or demonstrate device safety. The water service is simulated. No participant records, device payloads, original language utterances or model weights are included.
+
+## Data provenance
+
+The archive includes attribution and transformation details. Aggregated delay pairs and indexed delays derive from [Lapland University of Applied Sciences](https://doi.org/10.5281/zenodo.18150618) and the [Jitterbug example](https://github.com/estcarisimo/jitterbug). The original Jitterbug MIT notice is preserved as supplied in the source. The language panel uses remapped categories and derived scores from [Amazon MASSIVE](https://huggingface.co/datasets/AmazonScience/massive), copyright Amazon.com Inc. or its affiliates. The Lapland and MASSIVE sources use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Consult each folder’s documentation for changes and source-specific terms.
