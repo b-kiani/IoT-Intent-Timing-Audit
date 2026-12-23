@@ -1,5 +1,13 @@
 # IoT intent and evidence timing · Numerical audits
 
+## Cross-family calibration and matched omissions • Version 11
+
+[Download the provider numerical audit](IoT_Provider_Audit_v11.zip) • 23 December 2026
+
+Extract separately and run **python -B verify.py** with CPython 3.12. This adds transfer across 14 service families, registry-only catalogs, matched omission controls and refitted exclusion tests. It also checks sensitivity to tie order and threshold fitting on the earlier panel. Both panels use TAPIR [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). See the enclosed codebook for attribution, transformations and limitations. The two panels reuse the same source release.
+
+SHA-256 **b5512c32cdc817e21433a717ee69a7a1958021be994713046f1dfb30e363a972**
+
 ## Recorded automations and physical sensors · Version 10
 
 [Download the external numerical audit](IoT_External_Audit_v10.zip) · 23 December 2026
