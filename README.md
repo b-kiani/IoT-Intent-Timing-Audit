@@ -1,4 +1,14 @@
-# IoT intent and evidence timing — numerical audit
+# IoT intent and evidence timing · Numerical audits
+
+## Recorded automations and physical sensors · Version 10
+
+[Download the external numerical audit](IoT_External_Audit_v10.zip) · 23 December 2026
+
+Extract this ZIP into its own directory and run `python -B verify.py` with CPython 3.12. No network connection is needed. The two panels start from archived candidate scores and sensor block counts. See the enclosed source notices for licences and the codebook for the missing-reference rules. This archive adds to the earlier audit below. Both can be verified separately. No private manuscript, original automation text or device credentials are included.
+
+SHA-256 `0762791bcc4554184256e551128cb4c9668c2ed85704fa00f05843f1f5d845cd`
+
+## Inspection, MASSIVE and water panels · Version 9
 
 [Download the numerical audit](IoT_Numerical_Audit_v9.zip) · Version 9 · 23 December 2026
 
