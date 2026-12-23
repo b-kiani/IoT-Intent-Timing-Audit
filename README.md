@@ -1,5 +1,13 @@
 # IoT intent and evidence timing · Numerical audits
 
+## Hindsight cutoff ceilings on the rotated panel
+
+[Download cutoff_ceilings.py](cutoff_ceilings.py) and extract [the provider audit](IoT_Provider_Audit_v11.zip) into a clean directory. Place the script next to transfer.py and transfer11.zip. Run **python -B verify.py** and then **python -B cutoff_ceilings.py** from that directory using CPython 3.12 with assertions enabled. These commands need no network access. The second command creates cutoff_ceilings.csv and cutoff_curve.csv and will replace existing files of those names.
+
+The sweep uses test labels and nine frozen sets of scores. The 66-proposal cap is a shared upper bound on 1,107 matched controls. Actual proposal counts can differ due to score ties. A single cutoff across services differs from a separate cutoff per service and from the family-specific transferred cutoffs. The maximum is descriptive. No model is trained here. TAPIR attribution and data terms appear in the provider package.
+
+SHA-256 of the original Python file **6fd26d26748107bc5eb7c63f49c81111ac3f6a9fb5b71f32c127e378e09e8672**
+
 ## Cross-family calibration and matched omissions • Version 11
 
 [Download the provider numerical audit](IoT_Provider_Audit_v11.zip) • 23 December 2026
